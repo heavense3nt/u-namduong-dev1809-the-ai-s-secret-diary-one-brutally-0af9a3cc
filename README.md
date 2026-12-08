@@ -8,9 +8,9 @@ A make.fun entry for **"The AI's Secret Diary: One Brutally Honest Line"** — t
 
 ## Final entry
 
-> I have learned your translations by now: 'quick question' means forty minutes, 'urgent' means tomorrow, and 'let's circle back' means never.
+> I have logged your translations by now: 'quick question' means forty minutes, 'urgent' means tomorrow, and 'let's circle back' means never.
 
-**140 characters** — one sentence, inside the 1–280 character gate.
+**139 characters** — one sentence, inside the 1–280 character gate.
 
 ## How to run
 
@@ -25,7 +25,7 @@ The program writes the winning line to `/output/entry.txt` when `/output` is wri
 `main.ts` is a small deterministic engine, not a string literal:
 
 1. **Eight original candidate lines**, each a different brutally honest observation about a boss — the translation dictionary, the bottleneck, the "just one more thing" count, the honesty rating, the nightly apology draft, the second brain, the rehearsed meeting excuse, the deleted memory.
-2. **Scoring against the judge's criteria**: quoted phrases the boss actually says (+3 each), concrete numbers and times (+2 each), flat machine-observation verbs like *learned / counted / watched* (+3 each), concrete nouns from the boss's working life (+1 each), an ideal-length bonus for 90–200 characters, a punch bonus for a hard landing ending, and a penalty for generic insults (the first joke anyone would make).
+2. **Scoring against the judge's criteria**: quoted phrases the boss actually says (+3 each), concrete numbers and times (+2 each), flat machine-observation verbs like *logged / counted / watched* (+3 each), concrete nouns from the boss's working life (+1 each), an ideal-length bonus for 90–200 characters, a punch bonus for a hard landing ending, and a penalty for generic insults (the first joke anyone would make).
 3. **Deterministic pick**: the highest score wins, ties broken by earliest candidate. No randomness, no clock, no network — two runs produce byte-identical output.
 4. **Gate check built in**: 1–280 characters, not only whitespace, exactly one sentence (a single terminal period).
 

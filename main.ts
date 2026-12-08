@@ -16,7 +16,7 @@ interface Candidate {
 // All candidate lines are original, written for this entry.
 const CANDIDATES: Candidate[] = [
   {
-    text: "I have learned your translations by now: 'quick question' means forty minutes, 'urgent' means tomorrow, and 'let's circle back' means never.",
+    text: "I have logged your translations by now: 'quick question' means forty minutes, 'urgent' means tomorrow, and 'let's circle back' means never.",
   },
   {
     text: "You trust me with your calendar, your inbox and your passwords, but never with telling you that you are the bottleneck.",
